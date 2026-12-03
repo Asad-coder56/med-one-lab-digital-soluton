@@ -1,0 +1,19 @@
+# Dependencies
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Generated output
+client/dist/
+**/coverage/
+**/*.log
+
+# Local uploads may contain private health information
+server/uploads/
+
+# Operating system files
+.DS_Store
+Thumbs.db

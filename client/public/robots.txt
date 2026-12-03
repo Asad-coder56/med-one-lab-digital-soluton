@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /portal
+Disallow: /employee/clock
+
+Sitemap: https://medonelab.pk/sitemap.xml

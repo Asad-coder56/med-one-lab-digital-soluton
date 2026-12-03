@@ -1,0 +1,66 @@
+export const DEFAULT_DOCTORS = [
+  {
+    id: 'default-doc-1',
+    name: 'Dr. M. Usman Sharif',
+    name_ur: 'ڈاکٹر عثمان شریف',
+    specialty: 'Child Specialist',
+    specialty_ur: 'ماہر امراض اطفال',
+    qualification: 'MBBS, FCPS (Pediatric Medicine) · HOD Mansoorah Hospital',
+    timings: '7:00 PM – 9:00 PM (Mon – Sat)',
+    timings_ur: 'شام 7 تا 9 بجے (پیر تا ہفتہ)',
+    is_featured: true,
+  },
+  {
+    id: 'default-doc-2',
+    name: 'Medical Specialist',
+    name_ur: 'میڈیکل سپیشلسٹ',
+    specialty: 'General & Internal Medicine',
+    specialty_ur: 'جنرل اور داخلی امراض',
+    qualification: 'MBBS, FCPS (Medicine)',
+    timings: 'By appointment',
+    timings_ur: 'ملاقات کے وقت کے مطابق',
+    is_featured: false,
+  },
+  {
+    id: 'default-doc-3',
+    name: 'Liver & Stomach Specialist',
+    name_ur: 'ماہر امراض جگر و معدہ',
+    specialty: 'Gastroenterology & Hepatology',
+    specialty_ur: 'معدہ اور جگر کے امراض',
+    qualification: 'MBBS, FCPS',
+    timings: 'By appointment',
+    timings_ur: 'ملاقات کے وقت کے مطابق',
+    is_featured: false,
+  },
+  {
+    id: 'default-doc-4',
+    name: 'Skin Specialist',
+    name_ur: 'ماہر امراض جلد',
+    specialty: 'Dermatology & Skin Care',
+    specialty_ur: 'جلد، بال اور الرجی',
+    qualification: 'MBBS, FCPS (Dermatology)',
+    timings: 'By appointment',
+    timings_ur: 'ملاقات کے وقت کے مطابق',
+    is_featured: false,
+  },
+];
+
+export const localizedLabServices = (t) => [
+  { id: 'svc-1', name: t.labBloodTests, description: t.labBloodTestsDesc },
+  { id: 'svc-2', name: t.labUltrasound, description: t.labUltrasoundDesc },
+  { id: 'svc-3', name: t.labOperations, description: t.labOperationsDesc },
+  { id: 'svc-4', name: t.labHomeSampling, description: t.labHomeSamplingDesc },
+  { id: 'svc-5', name: t.labHomeInjection, description: t.labHomeInjectionDesc },
+  { id: 'svc-6', name: t.labHomeDelivery, description: t.labHomeDeliveryDesc },
+];
+
+export const testCategoryList = (t) => [
+  t.testCategoryBlood,
+  t.testCategoryDiabetes,
+  t.testCategoryLiverKidney,
+  t.testCategoryHeart,
+  t.testCategoryThyroid,
+  t.testCategoryInfection,
+  t.testCategoryUrine,
+  t.testCategoryVitamins,
+];
